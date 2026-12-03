@@ -11,13 +11,15 @@
 
 I build modern web applications and explore AI-powered solutions, focusing on clean code, performance, usability, and practical problem-solving.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI%20Engineering-2563EB?style=for-the-badge" alt="Development Focus" />
-</p>
 
 <p align="center">
+  <a href="https://github.com/iamkemal">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI%20Engineering-2563EB?style=for-the-badge" alt="Development Focus" />
   <img src="https://komarev.com/ghpvc/?username=iamkemal&label=PROFILE+VIEWS&color=blue&style=flat-square" alt="Profile Views" />
 </p>
+
 
 
 
