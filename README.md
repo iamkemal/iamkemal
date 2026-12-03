@@ -66,7 +66,7 @@ A web-based management system designed to organize stationery inventory, sales, 
 - **Focus:** Inventory management, sales tracking, role-based access and reporting
 - **Repository:** [View my GitHub repositories](https://github.com/iamkemal?tab=repositories)
 
-### 📚 CropGuard - AI Crop Disease Detection System
+### 🤖 CropGuard - AI Crop Disease Detection System
 
 A Rule-based and Flask-based crop disease detection application designed primarily for maize and tomato farmers.
 
