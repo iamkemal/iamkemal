@@ -18,6 +18,7 @@ I build modern web applications and explore AI-powered solutions, focusing on cl
   </a>
   <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-2563EB?style=for-the-badge" alt="Development Focus" />
 </p>
+![Profile Views](https://komarev.com/ghpvc/?username=iamkemal&label=PROFILE+VIEWS&color=blue&style=flat-square)
 
 ---
 
