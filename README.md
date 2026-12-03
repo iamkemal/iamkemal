@@ -42,7 +42,7 @@ I build modern web applications and explore AI-powered solutions, focusing on cl
 
 ### Frameworks & Libraries
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,react,bootstrap,flask,keras" alt="Laravel, React, Bootstrap, Flask, Keras" />
+  <img src="https://skillicons.dev/icons?i=laravel,react,bootstrap,flask" alt="Laravel, React, Bootstrap, Flask" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" height="48" alt="Keras" />
 </p>
 
