@@ -13,7 +13,7 @@ I build modern web applications and explore AI-powered solutions, focusing on cl
 
 <p align="center">
   <a href="https://github.com/iamkemal">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
   </a>
   <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI%20Engineering-2563EB?style=for-the-badge" alt="Development Focus" />
 </p>
