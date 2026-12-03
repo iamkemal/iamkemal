@@ -17,7 +17,7 @@ I build modern web applications and explore AI-powered solutions, focusing on cl
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
   </a>
   <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-2563EB?style=for-the-badge" alt="Development Focus" />
- ![Profile Views](https://komarev.com/ghpvc/?username=iamkemal&label=PROFILE+VIEWS&color=blue&style=flat-square)
+ <img src="https://komarev.com/ghpvc/?username=iamkemal&label=PROFILE+VIEWS&color=blue&style=flat-square" alt="Profile Views" />
 </p>
 
 
