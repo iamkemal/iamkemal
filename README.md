@@ -66,6 +66,15 @@ A web-based management system designed to organize stationery inventory, sales, 
 - **Focus:** Inventory management, sales tracking, role-based access and reporting
 - **Repository:** [View my GitHub repositories](https://github.com/iamkemal?tab=repositories)
 
+### 📚 CropGuard - AI Crop Disease Detection System
+
+A Rule-based and Flask-based crop disease detection application designed primarily for maize and tomato farmers.
+
+- **Core technologies:** Python, JavaScript, HTML & CSS, Flask, SQl lite, Git & GitHub
+- **Focus:** Developing an AI-powered agricultural decision-support system that combines symptom-based reasoning and pretrained image classification to support early identification of maize and tomato diseases and provide actionable management recommendations.
+- **Repository:** [View my GitHub repositories](https://github.com/iamkemal?tab=repositories)
+
+
 ---
 
 ## `> git stats`
