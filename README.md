@@ -48,8 +48,9 @@ I build modern web applications and explore AI-powered solutions, focusing on cl
 
 ### Database & Development Tools
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,git,github,visualstudio,vscode" alt="MySQL, Git, GitHub, Visual Studio and VS Code" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,sqlite,git,github,vscode,visualstudio,postman,pycharm" alt="MySQL, SQLite, Git, GitHub, VS Code, Visual Studio, Postman and PyCharm" />
 </p>
+
 
 ---
 
